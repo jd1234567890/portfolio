@@ -37,13 +37,18 @@ st.caption(
 # ----------------------------------------------------------------------------
 # Data loading — cached so filters feel instant
 # ----------------------------------------------------------------------------
-@st.cache_data(show_spinner="Loading 120k wine reviews…")
+@st.cache_data(show_spinner="Loading wine reviews…")
 def get_data():
-    data_path = Path("data/winemag-data-130k-v2.csv")
-    if not data_path.exists():
+    # Try full dataset first (local dev), fall back to sample (live site)
+    full_path = Path("data/winemag-data-130k-v2.csv")
+    sample_path = Path("data/winemag-sample.csv")
+    
+    if full_path.exists():
+        return load_wine_data(full_path)
+    elif sample_path.exists():
+        return load_wine_data(sample_path)
+    else:
         return None
-    return load_wine_data(data_path)
-
 
 @st.cache_resource(show_spinner="Setting up sentiment tools…")
 def setup_nltk():
