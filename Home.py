@@ -39,31 +39,21 @@ load_css()
 # ----------------------------------------------------------------------------
 # Hero section
 # ----------------------------------------------------------------------------
-col_text, col_img = st.columns([3, 1])
+st.markdown('<div class="hero-name">Jivomir Dimitrov</div>', unsafe_allow_html=True)
+st.markdown(
+    '<div class="hero-tag">Data scientist · analyst · engineer</div>',
+    unsafe_allow_html=True,
+)
+st.write(
+    "MSc Applied Econometrics & Economic Modelling, Sofia University. "
+    "I turn messy data into models and dashboards. "
+)
+st.markdown(
+    "[GitHub](https://github.com/jd1234567890) · "
+    "[LinkedIn](https://www.linkedin.com/in/jivomir-dimitrov-565074b0/) · "
+    "[Email](mailto:jivomir.dimitrov@hotmail.com)"
+)
 
-with col_text:
-    st.markdown('<div class="hero-name">Jivomir Dimitrov</div>', unsafe_allow_html=True)
-    st.markdown(
-        '<div class="hero-tag">Data scientist · analyst · engineer</div>',
-        unsafe_allow_html=True,
-    )
-    st.write(
-        "MSc Applied Econometrics & Economic Modelling, Sofia University. "
-        "I turn messy data into models and dashboards that actually ship. "
-        "This portfolio is built end-to-end in Python with Streamlit."
-    )
-    st.markdown(
-        "[GitHub](https://github.com/YOUR_USERNAME) · "
-        "[LinkedIn](https://www.linkedin.com/in/YOUR_HANDLE) · "
-        "[Email](mailto:you@example.com)"
-    )
-
-with col_img:
-    avatar_path = Path("assets/profile.jpg")
-    if avatar_path.exists():
-        st.image(str(avatar_path), width=170)
-    else:
-        st.info("Add `assets/profile.jpg` for your photo here.")
 
 st.divider()
 
