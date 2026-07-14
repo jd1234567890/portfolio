@@ -21,6 +21,7 @@ models/*.joblib
 !models/.gitkeep
 
 data/*.csv
+!data/winemag-sample.csv
 data/*.parquet
 !data/.gitkeep
 !data/README.md
