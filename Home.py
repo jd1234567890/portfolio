@@ -129,7 +129,6 @@ m1, m2, m3, m4 = st.columns(4)
 m1.metric("Years in data", "10+")
 m2.metric("Languages", "3")
 m3.metric("Projects shipped", "1+")
-m4.metric("Coffees per day", "4")
 
 st.caption(
     "Built with Streamlit · Code on "
