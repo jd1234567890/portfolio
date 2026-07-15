@@ -23,17 +23,7 @@ projects = [
         ),
         "stack": ["DuckDB", "dbt", "Prefect", "Metabase", "Python"],
     },
-    {
-        "icon": "🔍",
-        "title": "Interactive EDA tool",
-        "status": "Planned · Q3",
-        "description": (
-            "Drag-and-drop any CSV and get instant EDA: distributions, missing values, "
-            "outliers, correlations, and a downloadable HTML report. Powered by "
-            "ydata-profiling and a thin Streamlit wrapper."
-        ),
-        "stack": ["Streamlit", "pandas", "ydata-profiling", "Plotly"],
-    },
+
     {
         "icon": "🚀",
         "title": "ML model deployment with FastAPI",
